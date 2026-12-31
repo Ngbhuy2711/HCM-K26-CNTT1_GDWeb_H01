@@ -285,4 +285,65 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+
+/* Ảnh co giãn: không rộng hơn khung chứa và giữ tỉ lệ */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Quy tắc gốc cho điện thoại (< 768px) */
+.hero {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-img {
+  width: 100%;
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.card {
+  flex-direction: column;
+  flex-basis: 100%;
+}
+
+.card-img {
+  flex: none;
+  width: 100%;
+}
+
+/* Màn hình từ 768px trở lên (Tablet) */
+@media (min-width: 768px) {
+  .hero {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+
+  .hero-img {
+    width: 45%;
+  }
+
+  .card {
+    flex-direction: row;
+  }
+
+  .card-img {
+    flex: 0 0 40%;
+  }
+}
+
+/* Màn hình từ 1024px trở lên (Desktop) */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 48%;
+  }
+}
   
