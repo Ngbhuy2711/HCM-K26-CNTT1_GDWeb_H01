@@ -11,10 +11,10 @@
 
 > Chấm trực tiếp trên file meomap/css/style.css.
 
-- [ ] Ảnh co giãn
-- [ ] Khối thẻ 1 / 1 / 2 thẻ mỗi hàng
-- [ ] .hero xếp dọc dưới 768px, cùng hàng từ 768px
-- [ ] Thẻ dọc dưới 768px, nằm ngang từ 768px
+- [x] Ảnh co giãn
+- [x] Khối thẻ 1 / 1 / 2 thẻ mỗi hàng
+- [x] .hero xếp dọc dưới 768px, cùng hàng từ 768px
+- [x] Thẻ dọc dưới 768px, nằm ngang từ 768px
 
 ## 4.8. Phản biện CSS do AI viết (file ai_goi_y.css)
 
